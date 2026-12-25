@@ -22,7 +22,7 @@ PROJECTS = [
 def stats():
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
-        return {"contributions": 524, "repositories": 25, "followers": 8, "weeks": []}
+        return {"contributions": 524, "repositories": 25,  "weeks": []}
     q = """query($u:String!){user(login:$u){followers{totalCount}
       repositories(privacy:PUBLIC,ownerAffiliations:OWNER){totalCount}
       contributionsCollection{contributionCalendar{totalContributions
